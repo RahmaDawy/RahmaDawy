@@ -65,7 +65,7 @@ I'm an **AI & Data Science undergraduate at E-JUST** focused on AI engineering: 
 </p>
 
 <p align="center">
-    <img width="100%" src="https://ghchart.rshah.org/2F55D4/RahmaDawy" alt="Contribution graph">username=RahmaDawy&amp;bg_color=F6F6F2&amp;color=1A1512&amp;line=2F55D4&amp;point=FF4F8B&amp;area=true&amp;hide_border=true" alt="Contribution graph">
+  <img width="100%" src="https://ghchart.rshah.org/2F55D4/RahmaDawy" alt="Contribution graph">
 </p>
 
 <p align="center"><b>Let's build something that ships.</b> 🚀</p>
