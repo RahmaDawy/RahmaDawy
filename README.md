@@ -1,9 +1,9 @@
 <p align="center"><img src="banner.svg" alt="Rahma Dawy, AI engineer" width="100%"></p>
 
 <p align="center">
-<a href="mailto:dawyrahma@gmail.com">![Email](https://img.shields.io/badge/Email-FF4F8B?style=for-the-badge&logo=gmail&logoColor=white)</a>
-<a href="https://linkedin.com/in/rahmadawy">![LinkedIn](https://img.shields.io/badge/LinkedIn-2F55D4?style=for-the-badge)</a>
-<a href="https://huggingface.co/RahmaDawi">![Hugging Face](https://img.shields.io/badge/Hugging_Face-F4C44E?style=for-the-badge&logo=huggingface&logoColor=white)</a>
+<a href="mailto:dawyrahma@gmail.com"><img src="https://img.shields.io/badge/Email-FF4F8B?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
+<a href="https://linkedin.com/in/rahmadawy"><img src="https://img.shields.io/badge/LinkedIn-2F55D4?style=for-the-badge" alt="LinkedIn"></a>
+<a href="https://huggingface.co/RahmaDawi"><img src="https://img.shields.io/badge/Hugging_Face-F4C44E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face"></a>
 </p>
 
 ## 👋 What's up
