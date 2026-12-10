@@ -53,4 +53,19 @@ I'm an **AI & Data Science undergraduate at E-JUST** focused on AI engineering: 
 - **HCIA DataCom Intern**, ERI / Huawei (Aug – Sep 2024)
 - **WordPress Website Designer**, Tajamat (freelance, 1 year)
 
+## 📈 GitHub activity
+
+<p align="center">
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=RahmaDawy&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;bg_color=F6F6F2&amp;title_color=2F55D4&amp;text_color=1A1512&amp;icon_color=EE6C4D&amp;border_radius=16" alt="GitHub stats and commits">
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=RahmaDawy&amp;layout=compact&amp;hide_border=true&amp;bg_color=F6F6F2&amp;title_color=2F55D4&amp;text_color=1A1512&amp;border_radius=16" alt="Most used languages">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=RahmaDawy&amp;hide_border=true&amp;background=F6F6F2&amp;ring=EE6C4D&amp;fire=FF4F8B&amp;currStreakLabel=2F55D4" alt="Contribution streak">
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=RahmaDawy&amp;bg_color=F6F6F2&amp;color=1A1512&amp;line=2F55D4&amp;point=FF4F8B&amp;area=true&amp;hide_border=true" alt="Contribution graph">
+</p>
+
 <p align="center"><b>Let's build something that ships.</b> 🚀</p>
